@@ -1,6 +1,6 @@
 # 삐삐의 일상
 
-서수현 님의 개인 블로그입니다. 요리 기록, 여행 기록, 피클(AI 비서) 소개 글을 올립니다.
+삐삐의 개인 블로그입니다. 요리 기록, 여행 기록, 피클(AI 비서) 소개 글을 올립니다.
 빌드 도구 없이 순수 HTML/CSS/JS로 동작하고, GitHub Pages에 그대로 올리면 됩니다.
 
 - 주소(예정): https://ppippie818.github.io
@@ -105,7 +105,7 @@ python3 -m http.server 8000
 
 `index.html`을 파일로 바로 열어도 대부분 보이지만, 위 방식이 실제 배포와 가장 비슷합니다.
 
-## GitHub Pages에 올리기 (아직 하지 않음 — 서수현 님 확인 후)
+## GitHub Pages에 올리기
 
 1. GitHub에 `ppippie818.github.io` 이름으로 **public** 저장소를 만듭니다.
 2. 이 폴더의 파일 전체를 저장소 루트에 올립니다. (`ppippie818-blog` 폴더가 아니라 그 안의 내용)
