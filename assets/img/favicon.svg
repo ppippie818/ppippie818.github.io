@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="삐삐의 일상">
+  <rect width="64" height="64" rx="14" fill="#faf7f1"/>
+  <rect x="19" y="13" width="26" height="8" rx="3" fill="#6c7d60"/>
+  <rect x="16" y="22" width="32" height="30" rx="9" fill="#8d9b6e"/>
+  <circle cx="26" cy="36" r="2.2" fill="#241f19"/>
+  <circle cx="38" cy="36" r="2.2" fill="#241f19"/>
+  <path d="M27 43c2.4 2.2 7.6 2.2 10 0" stroke="#241f19" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>
