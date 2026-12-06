@@ -15,6 +15,7 @@
   --clay: #ac5639;
   --clay-soft: #c97a5d;
   --sage: #6c7d60;
+  --plum: #7b6280;
   --butter: #f4ebdb;
   --butter-line: #e3d3b8;
 
@@ -516,6 +517,9 @@ button {
 .card-cat[data-category="travel"] {
   color: var(--sage);
 }
+.card-cat[data-category="trend"] {
+  color: var(--plum);
+}
 
 .card-title {
   margin: 10px 0 0;
@@ -741,6 +745,9 @@ button {
 }
 .article-cat[data-category="pickle"] {
   color: var(--sage);
+}
+.article-cat[data-category="trend"] {
+  color: var(--plum);
 }
 
 .article-title {

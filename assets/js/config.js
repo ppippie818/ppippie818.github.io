@@ -19,6 +19,7 @@ const SITE = {
   categories: {
     cooking: "요리",
     travel: "여행",
+    trend: "트렌드",
     pickle: "피클",
   },
 };
