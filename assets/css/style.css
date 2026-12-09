@@ -819,6 +819,13 @@ button {
 .prose p {
   margin: 0 0 1.35em;
 }
+.prose p.tags {
+  margin-top: 2.2em;
+  font-size: 0.86em;
+  line-height: 2;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+}
 .prose strong {
   color: var(--ink);
   font-weight: 600;
